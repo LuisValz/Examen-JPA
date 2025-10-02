@@ -1,0 +1,7 @@
+DAO\ISuperHeroeDAO.class
+org\itson\superheroejpa_253255\SuperHeroeJPA_253255.class
+DAO\SuperHeroeDAO.class
+entity\IdentidadSecreta.class
+entity\SuperHeroe.class
+util\JpaUtil.class
+entity\Universo.class
